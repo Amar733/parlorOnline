@@ -1,0 +1,282 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Default Palette */
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 224 71% 4%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 224 71% 4%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 224 71% 4%;
+
+    --primary: 173 80% 25%; /* Default: Dark Green-Teal */
+    --primary-foreground: 180 14% 97%;
+
+    --secondary: 174 65% 85%; /* Default: Light Mint */
+    --secondary-foreground: 173 80% 20%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --accent: 38 92% 50%; /* Default: Gold */
+    --accent-foreground: 24 9.8% 10%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 60 9.1% 97.8%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 173 80% 25%;
+
+    --chart-1: 173 70% 40%;
+    --chart-2: 38 80% 55%;
+    --chart-3: 200 80% 50%;
+    --chart-4: 170 60% 70%;
+    --chart-5: 27 87% 67%;
+
+    --radius: 0.5rem;
+  }
+
+  .dark, .dark.palette-default {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 173 80% 35%;
+    --primary-foreground: 180 14% 97%;
+
+    --secondary: 174 65% 25%;
+    --secondary-foreground: 180 14% 97%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 38 92% 60%;
+    --accent-foreground: 24 9.8% 10%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 85.7% 97.3%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 173 80% 35%;
+    
+    --chart-1: 173 70% 50%;
+    --chart-2: 38 80% 65%;
+    --chart-3: 200 80% 60%;
+    --chart-4: 170 60% 80%;
+    --chart-5: 27 87% 77%;
+  }
+
+  /* Green Palette */
+  .light.palette-green {
+    --primary: 142 76% 36%;
+    --primary-foreground: 142 50% 97%;
+    --secondary: 142 50% 90%;
+    --secondary-foreground: 142 76% 20%;
+    --ring: 142 76% 36%;
+  }
+  .dark.palette-green {
+    --primary: 142 66% 46%;
+    --primary-foreground: 142 50% 97%;
+    --secondary: 142 30% 20%;
+    --secondary-foreground: 142 50% 90%;
+    --accent: 45 90% 60%;
+    --accent-foreground: 45 100% 10%;
+    --ring: 142 66% 46%;
+  }
+
+  /* Blue Palette */
+  .light.palette-blue {
+    --primary: 217 91% 60%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 216 100% 97%;
+    --secondary-foreground: 217 91% 30%;
+    --ring: 217 91% 60%;
+  }
+  .dark.palette-blue {
+    --primary: 217 91% 70%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 216 40% 15%;
+    --secondary-foreground: 216 100% 97%;
+    --accent: 24 95% 63%;
+    --accent-foreground: 24 95% 98%;
+    --ring: 217 91% 70%;
+  }
+
+  /* Rose Palette */
+  .light.palette-rose {
+    --primary: 347 77% 58%;
+    --primary-foreground: 347 50% 98%;
+    --secondary: 347 30% 92%;
+    --secondary-foreground: 347 77% 30%;
+    --ring: 347 77% 58%;
+  }
+  .dark.palette-rose {
+    --primary: 347 67% 68%;
+    --primary-foreground: 347 50% 98%;
+    --secondary: 347 30% 22%;
+    --secondary-foreground: 347 30% 92%;
+    --accent: 347 90% 70%;
+    --accent-foreground: 347 100% 10%;
+    --ring: 347 67% 68%;
+  }
+
+  /* Indigo Palette */
+  .light.palette-indigo {
+    --primary: 245 86% 59%;
+    --primary-foreground: 245 50% 98%;
+    --secondary: 245 50% 93%;
+    --secondary-foreground: 245 86% 32%;
+    --ring: 245 86% 59%;
+  }
+  .dark.palette-indigo {
+    --primary: 245 76% 69%;
+    --primary-foreground: 245 50% 98%;
+    --secondary: 245 40% 23%;
+    --secondary-foreground: 245 50% 93%;
+    --accent: 300 80% 70%;
+    --accent-foreground: 300 90% 98%;
+    --ring: 245 76% 69%;
+  }
+
+  /* Orange Palette */
+  .light.palette-orange {
+    --primary: 25 95% 53%;
+    --primary-foreground: 25 50% 98%;
+    --secondary: 25 50% 94%;
+    --secondary-foreground: 25 95% 25%;
+    --ring: 25 95% 53%;
+  }
+  .dark.palette-orange {
+    --primary: 25 85% 63%;
+    --primary-foreground: 25 50% 98%;
+    --secondary: 25 40% 24%;
+    --secondary-foreground: 25 50% 94%;
+    --accent: 45 80% 65%;
+    --accent-foreground: 45 90% 5%;
+    --ring: 25 85% 63%;
+  }
+
+  /* Slate Palette */
+  .light.palette-slate {
+    --primary: 215 39% 51%;
+    --primary-foreground: 215 30% 98%;
+    --secondary: 215 20% 92%;
+    --secondary-foreground: 215 39% 25%;
+    --ring: 215 39% 51%;
+  }
+  .dark.palette-slate {
+    --primary: 215 29% 61%;
+    --primary-foreground: 215 30% 98%;
+    --secondary: 215 20% 22%;
+    --secondary-foreground: 215 20% 92%;
+    --accent: 215 70% 80%;
+    --accent-foreground: 215 80% 10%;
+    --ring: 215 29% 61%;
+  }
+
+  /* Stone Palette */
+  .light.palette-stone {
+    --primary: 35 22% 50%;
+    --primary-foreground: 35 20% 98%;
+    --secondary: 35 15% 91%;
+    --secondary-foreground: 35 22% 25%;
+    --ring: 35 22% 50%;
+  }
+  .dark.palette-stone {
+    --primary: 35 12% 60%;
+    --primary-foreground: 35 20% 98%;
+    --secondary: 35 10% 21%;
+    --secondary-foreground: 35 15% 91%;
+    --accent: 35 30% 75%;
+    --accent-foreground: 35 40% 5%;
+    --ring: 35 12% 60%;
+  }
+
+  /* Violet Palette */
+  .light.palette-violet {
+    --primary: 262 82% 62%;
+    --primary-foreground: 262 50% 98%;
+    --secondary: 262 50% 93%;
+    --secondary-foreground: 262 82% 35%;
+    --ring: 262 82% 62%;
+  }
+  .dark.palette-violet {
+    --primary: 262 72% 72%;
+    --primary-foreground: 262 50% 98%;
+    --secondary: 262 40% 23%;
+    --secondary-foreground: 262 50% 93%;
+    --accent: 280 80% 80%;
+    --accent-foreground: 280 90% 10%;
+    --ring: 262 72% 72%;
+  }
+
+  /* Teal Palette */
+  .light.palette-teal {
+    --primary: 180 75% 40%;
+    --primary-foreground: 180 50% 98%;
+    --secondary: 180 40% 90%;
+    --secondary-foreground: 180 75% 15%;
+    --ring: 180 75% 40%;
+  }
+  .dark.palette-teal {
+    --primary: 180 65% 50%;
+    --primary-foreground: 180 50% 98%;
+    --secondary: 180 30% 20%;
+    --secondary-foreground: 180 40% 90%;
+    --accent: 190 75% 75%;
+    --accent-foreground: 190 85% 5%;
+    --ring: 180 65% 50%;
+  }
+  
+  /* Red Palette */
+  .light.palette-red {
+    --primary: 0 72% 51%;
+    --primary-foreground: 0 50% 98%;
+    --secondary: 0 80% 96%;
+    --secondary-foreground: 0 72% 25%;
+    --ring: 0 72% 51%;
+  }
+  .dark.palette-red {
+    --primary: 0 62% 61%;
+    --primary-foreground: 0 50% 98%;
+    --secondary: 0 30% 18%;
+    --secondary-foreground: 0 80% 95%;
+    --accent: 38 92% 60%;
+    --accent-foreground: 38 92% 10%;
+    --ring: 0 62% 61%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  
+  :root.v2 { --radius: 0.5rem; }
+  :root.v3 { --radius: 0.75rem; }
+}
+
+/* Custom styles for react-compare-slider */
+@layer components {
+  .rcs-handle-icon > svg {
+    @apply w-6 h-6;
+  }
+}
+
+    
