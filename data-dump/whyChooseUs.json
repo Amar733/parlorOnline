@@ -1,0 +1,32 @@
+{
+  "page": "home",
+  "section": "whyChooseUs",
+  "data": [
+    {
+      "id": "feature1",
+      "icon": "/uploads/1762496092826-Expert_Beauty_Therapists_350x350.png",
+      "title": "Expert Beauty Therapists",
+      "description": "Our team consists of highly trained and certified professionals dedicated to enhancing your natural beauty."
+    },
+    {
+      "id": "feature2",
+      "icon": "/uploads/1762496109853-Premium_Products_350x350.png",
+      "title": "Premium Products",
+      "description": "We use only top-quality, trusted beauty and skincare products for safe and effective results."
+    },
+    {
+      "id": "feature3",
+      "icon": "/uploads/1762496124290-Personalized_Services_350x350.png",
+      "title": "Personalized Services",
+      "description": "Every treatment is tailored to your specific skin type, hair needs, and relaxation goals."
+    },
+    {
+      "id": "1752899181768",
+      "icon": "/uploads/1762496139302-Luxurious_Ambience_350x350.png",
+      "title": "Luxurious Ambience",
+      "description": "Step into a serene and hygienic space designed for your ultimate comfort and peace of mind."
+    }
+  ],
+  "createdAt": "2025-07-07T06:39:46.374Z",
+  "updatedAt": "2025-11-07T06:15:44.682Z"
+}

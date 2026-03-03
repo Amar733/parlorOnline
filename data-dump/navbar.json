@@ -1,0 +1,57 @@
+{
+  "page": "home",
+  "section": "navbar",
+  "data": {
+    "enabled": false,
+    "sticky": false,
+    "companyName": "Testingss",
+    "buttonText": "Register as Doctor",
+    "logo": {
+      "image": "/uploads/1761355222917-250x250.png",
+      "alt": "Company Logo",
+      "link": "/"
+    },
+    "items": [
+      {
+        "id": "1",
+        "text": "Home",
+        "link": "/"
+      },
+      {
+        "id": "2",
+        "text": "About Us",
+        "link": "/about"
+      },
+      {
+        "id": "3",
+        "text": "Services",
+        "link": "/service"
+      },
+      {
+        "id": "4",
+        "text": "Contact Us",
+        "link": "/contact"
+      },
+      {
+        "id": "1756989518496",
+        "text": "FAQ",
+        "link": "/faq"
+      }
+    ],
+    "seo": {
+      "title": "SRM Arnik Skin & Healthcare: Skin Clinic in New Town Kolkata",
+      "description": "Explore SRM Arnik Skin & Healthcare Clinic in New Town Kolkata. Get expert consultation for dermatology, hair loss and general health checkups from our leading doctors.",
+      "keywords": [
+        "SRM Arnik",
+        "Arnik Skin Clinic",
+        "Skin Clinic New Town Kolkata",
+        "Dermatologist New Town",
+        "Best Skin Doctor Kolkata",
+        "Skin & Healthcare Clinic"
+      ],
+      "slug": "srm-arnik-clinic-best-skin-hair-treatment-in-newtown-kolkata"
+    }
+  },
+  "createdAt": "2025-07-07T06:39:46.374Z",
+  "updatedAt": "2026-02-12T10:38:14.751Z"
+}

@@ -417,6 +417,40 @@ export async function getHeroSlides() {
   return heroSlides;
 }
 
+export async function getHero(): Promise<CmsData<any>> {
+  try {
+    const response = await fetch(`${API_BASE_URL}/home/hero`);
+    if (!response.ok) throw new Error("Failed to fetch hero");
+    const data = await response.json();
+    // API returns data as { services: [], isEnable: true }
+    return data;
+  } catch (error) {
+    console.error("getHero error:", error);
+    return {
+      page: "home",
+      section: "hero",
+      data: {},
+    };
+  }
+}
+
+export async function getHomePageAbout(): Promise<CmsData<any>> {
+  try {
+    const response = await fetch(`${API_BASE_URL}/home/homepage_about`);
+    if (!response.ok) throw new Error("Failed to fetch hero");
+    const data = await response.json();
+    // API returns data as { services: [], isEnable: true }
+    return data;
+  } catch (error) {
+    console.error("getHero error:", error);
+    return {
+      page: "home",
+      section: "homepage_about",
+      data: {},
+    };
+  }
+}
+
 export async function getServices(): Promise<CmsData<Service[]>> {
   try {
     const response = await fetch(`${API_BASE_URL}/home/services`);

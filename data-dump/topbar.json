@@ -1,0 +1,47 @@
+{
+  "page": "home",
+  "section": "topbar",
+  "data": {
+    "enabled": false,
+    "phone": "+91 7003385471",
+    "whatsappNumber": "+91 7003385471",
+    "callNumber": "+91 7003385471",
+    "email": "srmarnik@gmail.com",
+    "aboutClinic": "SRM Arnik: Your Premier Dermatology & Healthcare Destination in New Town, Kolkata\nWelcome to SRM Arnik Skin & Healthcare Clinic, the trusted name for advanced dermatology, cosmetology, and comprehensive healthcare services in New Town, Kolkata.\nAt SRM Arnik, we are committed to providing personalized, high-quality care using the latest medical technology and evidence-based practices. Our mission is to help you achieve optimal skin health and overall wellness.\nWhy Choose SRM Arnik in New Town Kolkata?\nExpert Care: Our clinic is led by highly qualified and experienced dermatologists and healthcare specialists dedicated to delivering exceptional results.\nComprehensive Services: We offer a full spectrum of treatments, from clinical dermatology for conditions like acne, eczema, and hair loss to advanced cosmetic procedures, including anti-aging, laser treatments, and aesthetic enhancements.\nState-of-the-Art Technology: We utilize cutting-edge equipment and globally recognized techniques to ensure safe, effective, and minimally invasive treatments.\nPatient-Centric Approach: Your health is our priority. We create customized treatment plans tailored to your unique skin type, concerns, and lifestyle.",
+    "location": "CE 1/A/151 1st Floor Street No 198 Action Area I New Town Kolkata - 700156",
+    "timing": "10:00 AM to 8:00 PM",
+    "details": "",
+    "mapUrl": "",
+    "facebook": "https://www.facebbbbook.com/srmarnik/",
+    "linkedin": "/",
+    "twitter": "/",
+    "instagram": "https://www.instagram.com/srmarnik/",
+    "seo": {
+      "title": "SRM Arnik Clinic: Best Skin & Healthcare | New Town Kolkata",
+      "description": "SRM Arnik Skin & Healthcare Clinic in New Town, Kolkata. Expert Dermatologists, Aesthetic Services, & Multi-Specialty Care. Book your appointment now.",
+      "keywords": [
+        "SRM Arnik Skin & Healthcare Clinic",
+        "Dermatologist New Town Kolkata",
+        "Skin Specialist New Town",
+        "Best Skin Clinic Kolkata",
+        "Healthcare Polyclinic New Town",
+        "SRM Arnik Clinic",
+        "Hair Treatment Kolkata",
+        "Nail Disease Treatment",
+        "Cosmetic Procedures Kolkata",
+        "Paediatric Consultation New Town",
+        "Near Axis Mall New Town",
+        "Skin Care Clinic Kolkata",
+        "Mole Wart Removal Kolkata",
+        "PRP GFC Treatment Kolkata",
+        "Dermatologist in New Town Kolkata",
+        "Skin Clinic New Town",
+        "Cosmetology Clinic Kolkata",
+        "Hair Loss Treatment New Town",
+        "Best Skin Care Clinic New Town"
+      ],
+      "slug": "srm-arnik-clinic-best-skin-healthcare-new-town-kolkata"
+    }
+  },
+  "updatedAt": "2026-02-10T07:01:17.190Z"
+}

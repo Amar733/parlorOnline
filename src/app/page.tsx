@@ -125,7 +125,7 @@ export default function Home() {
       <WhyChooseUs />
       {/* <TeamSection members={teamMembers} /> */}
       {/* <BeforeAfterSlider items={beforeAfters} /> */}
-      {/* <TestimonialsCarousel testimonials={testimonials} /> */}
+      <TestimonialsCarousel testimonials={testimonials} />
       {/* <BlogSection posts={blogPosts} /> */}
       {/* <HomeAppointment /> */}
       <FaqSection items={faqItems} />

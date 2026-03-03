@@ -1,0 +1,32 @@
+{
+  "page": "home",
+  "section": "testimonials",
+  "data": [
+    {
+      "id": "1",
+      "name": "Ananya Sharma",
+      "title": "Satisfied Patient",
+      "quote": "The care I received at SRM Arnik Clinic was exceptional. The doctors are knowledgeable and the staff is also very supportive. My skin has never looked better!",
+      "rating": 3,
+      "avatarUrl": "/uploads/1759735076502-41.png"
+    },
+    {
+      "id": "2",
+      "name": "Rohan Mehra",
+      "title": "Happy Client",
+      "quote": "Booking an appointment was easy and the clinic is hygenically clean, experience with reception and appointment process was structured and smooth. The doctor listened to my concerns and the treatment was very effective. Highly recommended.",
+      "rating": 5,
+      "avatarUrl": "/uploads/1759735234437-42.png"
+    },
+    {
+      "id": "3",
+      "name": "Priya Singh",
+      "title": "Long-time Patient",
+      "quote": "I've been visiting SRM Arnik from last 2months for my skin and my daughter general health. They have the best team of doctors who are a very compassionate. I trust them completely.",
+      "rating": 5,
+      "avatarUrl": "/uploads/1759735240850-41.png"
+    }
+  ],
+  "createdAt": "2025-08-05T11:55:26.146Z",
+  "updatedAt": "2025-10-20T02:24:07.564Z"
+}

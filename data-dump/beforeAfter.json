@@ -1,0 +1,43 @@
+{
+  "page": "home",
+  "section": "before_after",
+  "data": [
+    {
+      "id": "1",
+      "beforeImageUrl": "https://res.cloudinary.com/dlcn4rghm/image/upload/v1756880975/27E5235C-51CB-4CF1-A76C-DF7C9C87FEA1_fdtarf.jpg",
+      "afterImageUrl": "https://res.cloudinary.com/dlcn4rghm/image/upload/v1756880980/85C741D5-467F-4D99-896D-877826DB0A11_1_201_a_bcl7ml.jpg",
+      "title": "Acne Scar Reduction Test",
+      "description": "Microneedling Sessions to Significantly Reduce the Appearance of Acne Scars"
+    },
+    {
+      "id": "2",
+      "beforeImageUrl": "https://res.cloudinary.com/dlcn4rghm/image/upload/v1756880956/A47C3CC8-BD6E-4927-ACBA-D37696A2DD34_gbqy4t.jpg",
+      "afterImageUrl": "https://res.cloudinary.com/dlcn4rghm/image/upload/v1756880966/6728572D-927B-4CFA-91D2-F8F2978C2E24_cdyc4l.jpg",
+      "title": "Anti-Aging Treatment",
+      "description": "A Combination of NAD+, Botox & Dermal Fillers to Smoothen the Fine lines and Restore Your Youthful Appearence"
+    },
+    {
+      "id": "3",
+      "beforeImageUrl": "https://res.cloudinary.com/dlcn4rghm/image/upload/v1756880939/CA78FFBC-8B7C-44DE-9676-53051667EADA_1_201_a_gptjtl.jpg",
+      "afterImageUrl": "https://res.cloudinary.com/dlcn4rghm/image/upload/v1756880934/F34A90BC-7AB6-4F10-83C4-EB0DD46F90B8_1_201_a_fw7jgt.jpg",
+      "title": "Pigmentation Correction",
+      "description": "Chemical Peels to Even out Skin Tone and Reduce Hyperpigmentation"
+    },
+    {
+      "id": "1761188381786",
+      "beforeImageUrl": "/uploads/1761191030384-GFC_Before_300x400.png",
+      "afterImageUrl": "/uploads/1761191040020-GFC_After_300x400.png",
+      "title": "GFC Therapy is an Advanced Treatment for Rejuvenating the Rreducing Hair Fall",
+      "description": "GFC makes use of the Activated Growth Factors From Platelets in the Candidate’s Blood. Best Treatment for Hormonal Hair Loss Candidates with Guaranteed Results in as little as 2-3 Sessions."
+    },
+    {
+      "id": "1761191190179",
+      "beforeImageUrl": "/uploads/1761191481766-Wart_Removal_Before_300x400.png",
+      "afterImageUrl": "/uploads/1761191492800-Wart_removal_After_300x400.png",
+      "title": "Wart Removal Service",
+      "description": "Warts are Small & Scratchy Growth, Typically traced on the Hands, Feet, but often may found in different Locations of the Body. At SRM Arnik Skin & Healthcare Clinic Wart removal service are performed by an experienced MD Dermatologist with most advanced machine in Quick, Safe & Painless procedure"
+    }
+  ],
+  "createdAt": "2025-10-06T06:52:57.775Z",
+  "updatedAt": "2025-11-06T12:52:25.832Z"
+}

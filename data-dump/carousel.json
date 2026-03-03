@@ -1,0 +1,301 @@
+{
+  "page": "home",
+  "section": "carousel",
+  "data": {
+    "isEnable": true,
+    "slides": [
+      {
+        "id": "slide1",
+        "image": "/uploads/1762688856384-Asthetic_services_2_1920x1080.png",
+        "headline_small": "SKIN, HAIR & NAIL CARE nail",
+        "headline_main": "Top Aesthetic Services at SRM Arnik Skin & Healthcare Clinic",
+        "description": "<b>SRM Arnik Skin &amp; Healthcare Clinic is&nbsp;</b><b>one-stop destination</b> for comprehensive and personalized dermatological care, focusing on not just treating symptoms, but achieving <b>long-lasting aesthetic and health.</b>",
+        "button_text": "Book Appointment",
+        "button_link": "/book-appointment",
+        "seo": {
+          "title": "Aesthetic Services | SRM Arnik Skin Clinic | New Town, Kolkataata",
+          "description": "Achieve flawless skin with expert aesthetic services at SRM Arnik in New Town, Kolkata. We offer Medi-Facials, Chemical Peels, Acne Scar Reduction, Anti-Aging & more.",
+          "keywords": [
+            "srm arnik clinic new town kolkata",
+            "skin care clinic new town kolkata",
+            "dermatologist new town kolkata",
+            "hair loss treatment kolkata",
+            "nail fungus treatment kolkata",
+            "best skin specialist kolkata",
+            "aesthetic clinic new town",
+            "acne treatment kolkata",
+            "pimple removal new town",
+            "cosmetic dermatology kolkata",
+            "skin disease treatment kolkata"
+          ],
+          "slug": "top-aesthetic-services-at-srm-arnik-skin-healthcare-clinic"
+        },
+        "enabled": true,
+        "availability_text": "Available 9:00 AM to 8:00 PM",
+        "emergency_text": "",
+        "primaryButton": {
+          "enabled": true,
+          "buttonText": "Book Appointment",
+          "chooseModuleToOpen": "appointment"
+        },
+        "secondaryButton": {
+          "enabled": false,
+          "buttonText": "Know More",
+          "chooseModuleToOpen": "contact"
+        },
+        "short_description": "Top Aesthetic Services at SRM Arnik Skin & Healthcare Clinic"
+      },
+      {
+        "id": "1752840916430",
+        "image": "/uploads/1762689002584-Personalised_Care_1920x1080.png",
+        "headline_small": "SKIN & HEALTHCARE POLYCLINIC",
+        "headline_main": "Unlock Best Skin: Personalized Care by Expert Dermatologist",
+        "description": "<b>Top-tier skincare</b> and holistic <b>healthcare services</b> under one roof. Look no further than <b>SRM Arnik Skin &amp; Healthcare Clinic at New Town Kolkata;&nbsp;</b>offering a seamless, comprehensive approach to your well-being.",
+        "button_text": "Book Appoinment",
+        "button_link": "/",
+        "seo": {
+          "title": "Expert Dermatologist New Town Kolkata - Personalized Skin Care",
+          "description": "Get personalized care & solutions from the expert dermatologist at SRM Arnik Skin & Healthcare in New Town, Kolkata. Treat acne, hair loss, and more. Book your appointment now!",
+          "keywords": [
+            "SRM Arnik Skin & Healthcare",
+            "dermatologist New Town Kolkata",
+            "best skin clinic Kolkata",
+            "personalized care dermatologist",
+            "skin solutions expert",
+            "customized dermatology treatment",
+            "acne treatment Kolkata",
+            "hair loss specialist New Town",
+            "anti-aging solutions Kolkata",
+            "cosmetic dermatologist",
+            "dermatologist near me Kolkata",
+            "skin specialist Action Area 1",
+            "dermatology clinic New Town"
+          ],
+          "slug": "unlock-best-skin-personalized-care-by-expert-dermatologist"
+        },
+        "enabled": true,
+        "availability_text": "9:00 AM to 8:00 PM",
+        "emergency_text": "Available on Call",
+        "primaryButton": {
+          "enabled": true,
+          "buttonText": "Book Appointment",
+          "chooseModuleToOpen": "appointment"
+        },
+        "secondaryButton": {
+          "enabled": false,
+          "buttonText": "Know More",
+          "chooseModuleToOpen": "contact"
+        },
+        "short_description": "Unlock Best Skin: Personalized Care by Expert Dermatologist"
+      },
+      {
+        "id": "1753168144282",
+        "image": "/uploads/1753168166346-6-1920x1080_Paediatric.jpg",
+        "headline_small": "PAEDIATRIC CONSULTANCY",
+        "headline_main": "Expert Pediatric Consultation in New Town Kolkata at SRM Arnik",
+        "description": "At <b>SRM Arnik Skin &amp; Healthcare</b>, we are delighted to offer specialized <b>Paediatric Consultancy</b> services, ensuring your little one receives the highest standard of care right here in our clinic.",
+        "button_text": "Book Appointment",
+        "button_link": "/",
+        "seo": {
+          "title": "Paediatric Consultant New Town Kolkata | SRM Arnik Healthcare",
+          "description": "Expert paediatric consultancy in New Town, Kolkata. Comprehensive healthcare for children & babies at SRM Arnik Skin & Healthcare. Book an appointment today!",
+          "keywords": [
+            "Paediatric consultancy New Town Kolkata",
+            "Child specialist New Town",
+            "Best paediatrician Kolkata",
+            "Baby doctor near me New Town",
+            "Children's clinic Kolkata",
+            "SRM Arnik paediatric",
+            "Child healthcare New Town Kolkata",
+            "Paediatric doctor appointment",
+            "Kolkata child health services",
+            "Consultant paediatrician New Town"
+          ],
+          "slug": "expert-pediatric-consultation-in-new-town-kolkata-at-srm-arnik"
+        },
+        "enabled": true,
+        "availability_text": "",
+        "emergency_text": "",
+        "primaryButton": {
+          "enabled": true,
+          "buttonText": "Book Appointment",
+          "chooseModuleToOpen": "appointment"
+        },
+        "secondaryButton": {
+          "enabled": false,
+          "buttonText": "Know More",
+          "chooseModuleToOpen": "contact"
+        },
+        "short_description": "Expert Pediatric Consultation in New Town Kolkata at SRM Arnik"
+      },
+      {
+        "id": "1753168293298",
+        "image": "/uploads/1762689911711-Genital_&_Sexual_Disease_Consultation__1_1920x1080.png",
+        "headline_small": "SEXUAL DISEASE CONSULTATION",
+        "headline_main": "Genital & Sexual Disease Consultation in New Town, Kolkata",
+        "description": "At <b>SRM Arnik Skin &amp; Healthcare</b>,we are committed to providing discreet, professional, and comprehensive care in a supportive environment.",
+        "button_text": "Book Appointment",
+        "button_link": "/",
+        "seo": {
+          "title": "Genital & Sexual Disease Consultation | SRM Arnik, New Town Kolkata",
+          "description": "Expert, confidential Genital & Sexual Disease consultation in New Town, Kolkata. Get discrete diagnosis & treatment for STDs/STIs at SRM Arnik Skin & Healthcare.",
+          "keywords": [
+            "Genital Disease Consultation",
+            "Sexual Disease Consultation",
+            "Sexual Health Clinic Kolkata",
+            "SRM Arnik New Town Kolkata",
+            "Genital specialist New Town",
+            "Sexologist New Town Kolkata",
+            "Skin clinic Kolkata for STDs",
+            "Best doctor for STIs New Town",
+            "Genital warts treatment Kolkata",
+            "Discharge problem consultation Kolkata"
+          ],
+          "slug": "genital-sexual-disease-consultation-in-new-town-kolkata"
+        },
+        "enabled": true,
+        "availability_text": "",
+        "emergency_text": "",
+        "primaryButton": {
+          "enabled": true,
+          "buttonText": "Book Appointment",
+          "chooseModuleToOpen": "appointment"
+        },
+        "secondaryButton": {
+          "enabled": true,
+          "buttonText": "Know More",
+          "chooseModuleToOpen": "contact"
+        },
+        "short_description": "Genital & Sexual Disease Consultation in New Town, Kolkata"
+      },
+      {
+        "id": "1753168603190",
+        "image": "/uploads/1762689928115-Rejuvenation_&_Care__2_1920x1080.png",
+        "headline_small": "SKIN REJUVINATION & CARE",
+        "headline_main": "Rejuvenation & Care at SRM Arnik Skin & Healthcare Clinic, New Town, Kolkata",
+        "description": "<b>SRM Arnik Skin &amp; Healthcare Clinic in New Town, Kolkata</b>, is emerging as a premier destination for advanced <b>Skin Rejuvenation and Care</b>",
+        "button_text": "Book Appointment",
+        "button_link": "/",
+        "seo": {
+          "title": "Expert Skin Rejuvenation & Care | SRM Arnik, New Town Kolkata",
+          "description": "Get expert skin rejuvenation & care from a top Dermatologist at SRM Arnik Skin & Healthcare in New Town, Kolkata. Treat acne, wrinkles, and aging. Book a consultation!",
+          "keywords": [
+            "Skin Rejuvenation Kolkata",
+            "Dermatologist New Town Kolkata",
+            "Skin Care Clinic Kolkata",
+            "Best Skin Specialist New Town",
+            "Anti-Aging Treatment Kolkata",
+            "Skin Weightining treatment new town kolkata",
+            "Acne Treatment New Town",
+            "Wrinkle Treatment Kolkata",
+            "Skin Rejuvenation Expert",
+            "SRM Arnik Skin & Healthcare Clinic",
+            "Expert Dermatologist New Town Kolkata",
+            "Non-Surgical Skin Rejuvenation Kolkata",
+            "Affordable Skin Care Clinic New Town",
+            "Skin Whitening Treatment Kolkata Dermatologist"
+          ],
+          "slug": "rejuvenation-care-at-srm-arnik-skin-healthcare-clinic-new-town-kolkata"
+        },
+        "enabled": true,
+        "availability_text": "",
+        "emergency_text": "",
+        "primaryButton": {
+          "enabled": true,
+          "buttonText": "Book Appointment",
+          "chooseModuleToOpen": "appointment"
+        },
+        "secondaryButton": {
+          "enabled": true,
+          "buttonText": "Know More",
+          "chooseModuleToOpen": "contact"
+        },
+        "short_description": "Rejuvenation & Care at SRM Arnik Skin & Healthcare Clinic, New Town, Kolkata"
+      },
+      {
+        "id": "1758855581798",
+        "image": "/uploads/1762689950763-Mental_Health_Consultation_2_1920x1080.png",
+        "headline_small": "MENTAL HEALTH CONSULTATION",
+        "headline_main": "Mental Health Consultation at SRM Arnik Skin & Healthcare Clinic",
+        "description": "In <b>New Town, Kolkata</b>, if You are looking for a trusted space to address your emotional and psychological needs, <b>SRM Arnik Skin &amp; Healthcare Clinic</b> offers expert <b>Mental Health Consultation</b>.",
+        "button_text": "Book Appointment",
+        "button_link": "/",
+        "seo": {
+          "title": "Mental Health Consultation | New Town Kolkata | SRM Arnik Clinic",
+          "description": "Expert & confidential Mental Health Consultation in New Town, Kolkata, at SRM Arnik Skin & Healthcare. Start your journey to well-being today. Book an appointment now!",
+          "keywords": [
+            "mental health consultation",
+            "mental health services",
+            "mental well-being support",
+            "mental health clinic New Town Kolkata",
+            "best psychiatrist New Town",
+            "mental health consultation Kolkata",
+            "confidential mental health help",
+            "online mental health consultation Kolkata",
+            "depression and anxiety treatment New Town",
+            "stress management clinic"
+          ],
+          "slug": "mental-health-consultation-at-srm-arnik-skin-healthcare-clinic"
+        },
+        "enabled": true,
+        "availability_text": "",
+        "emergency_text": "",
+        "primaryButton": {
+          "enabled": true,
+          "buttonText": "Book Appointment",
+          "chooseModuleToOpen": "appointment"
+        },
+        "secondaryButton": {
+          "enabled": true,
+          "buttonText": "Know More",
+          "chooseModuleToOpen": "contact"
+        },
+        "short_description": "Mental Health Consultation at SRM Arnik Skin & Healthcare Clinic"
+      },
+      {
+        "id": "1758855806833",
+        "image": "/uploads/1762689970823-Specialized_Nephrology_4_1920x1080.png",
+        "headline_small": "KIDNEY DISEASE CONSULTATION",
+        "headline_main": "Specialized Nephrology - Access Expert Kidney Health advice ",
+        "description": "Expert <b>Nephrology Consultation</b> services are now available right here at<b>&nbsp;SRM Arnik Skin &amp; Healthcare clinic, New Town Kolkata</b>",
+        "button_text": "Book Appointment",
+        "button_link": "/",
+        "seo": {
+          "title": "Kidney Disease Consultation | SRM Arnik Clinic, New Town Kolkata",
+          "description": "Expert Kidney Disease Consultation in New Town, Kolkata at SRM Arnik Skin & Healthcare. Get professional diagnosis and personalized care for kidney health. Book your appointment today!",
+          "keywords": [
+            "Kidney disease consultation Kolkata",
+            "Nephrologist New Town Kolkata",
+            "Best kidney specialist New Town",
+            "SRM Arnik Kidney Clinic",
+            "Chronic kidney disease treatment Kolkata",
+            "Kidney health checkup New Town",
+            "Dialysis consultation New Town clinic",
+            "Symptoms of kidney failure doctor Kolkata",
+            "Kidney specialist near me Kolkata",
+            "Kidney doctor New Town",
+            "Kidney clinic New Town Kolkata",
+            "SRM Arnik Skin & Healthcare kidney"
+          ],
+          "slug": "specialized-nephrology-access-expert-kidney-health-advice-"
+        },
+        "enabled": true,
+        "availability_text": "",
+        "emergency_text": "",
+        "primaryButton": {
+          "enabled": true,
+          "buttonText": "Book Appointment",
+          "chooseModuleToOpen": "appointment"
+        },
+        "secondaryButton": {
+          "enabled": false,
+          "buttonText": "Contact Now",
+          "chooseModuleToOpen": "contact"
+        },
+        "short_description": "Specialized Nephrology Service - Access of Expert Kidney Health Advice "
+      }
+    ]
+  },
+  "createdAt": "2025-07-07T06:39:46.374Z",
+  "updatedAt": "2026-02-10T07:10:26.164Z"
+}

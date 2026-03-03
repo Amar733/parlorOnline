@@ -1,0 +1,70 @@
+{
+  "page": "about",
+  "section": "teamMembers",
+  "data": [
+    {
+      "id": "team1",
+      "name": "Dr. Satarupa Mondal",
+      "role": "MD Dermatologist (Gold Medalist)",
+      "image": "/uploads/1754391034665-1754320027877-Dr._Satarupa_Mondal_500x550-removebg-preview.png",
+      "slug": "dr-satarupa-mondal",
+      "title": "Dr. Satarupa Mondal | Skin Specialist in New Town, Kolkata | SRM Arnik",
+      "short_description": "Dr. Satarupa Monda, MD Dermatologist (Gold Medallist)l at SRM Arnik Skin & Healthcare in New Town, Kolkata offers expert dermatology services. Book your appointment for advanced skin, hair, and nail treatments and personalized care today.",
+      "description": "<span style=\"font-size: 14px;\"></span><p></p><font size=\"3\"><span style=\"font-size: 16px;\"><span style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: #3b82f680; --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-color: rgb(226, 232, 240); font-weight: bolder; color: rgb(2, 8, 23);\">Dr. Satarupa Mondal (MD Dermatology, Gold Medalist)</span><span style=\"color: rgb(2, 8, 23);\">&nbsp;is one of Kolkata’s leading dermatologists, known for her expertise in treating complex&nbsp;</span><em style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: #3b82f680; --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-color: rgb(226, 232, 240); color: rgb(2, 8, 23);\">skin, hair, and cosmetic</em><span style=\"color: rgb(2, 8, 23);\">&nbsp;concerns. She offers a wide range of services</span><font color=\"#ff3366\"> <b style=\"\">i</b><b>ncluding acne treatment, pigmentation correction,</b><b style=\"\"> </b></font><font color=\"#020817\">laser therapy, and aesthetic dermatology. With a compassionate </font><font color=\"#ff0000\">approach</font><span style=\"color: rgb(2, 8, 23);\"> and </span><font color=\"#000000\"><b>dedication</b></font><span style=\"color: rgb(2, 8, 23);\"> to excellence, Dr. Mondal ensures her patients receive personalized and <i>effective</i> care for all </span><font color=\"#000000\"><b><u>dermatological</u></b></font><font color=\"#020817\"> needs.&nbsp;</font><a href=\"https://drsatarupa.com\" style=\"\"><font color=\"#0066cc\">https://drsatarupa.com</font></a><br></span><span style=\"color: rgb(2, 8, 23);\"></span></font><p></p>",
+      "keywords": [],
+      "buttonText": "Know More"
+    },
+    {
+      "id": "team2",
+      "name": "Dr. Sisir Kumar Mondal",
+      "role": "MD Psychiatrist",
+      "image": "/uploads/1754466346726-Dr.Sishir_Kumar_Mondal_500x550.jpg",
+      "slug": "dr-sisir-kumar-mondal",
+      "title": "Experienced Psychiatrist in Kolkata | Dr. Sisir Kumar Mondal",
+      "short_description": "Trusted psychiatrist offering holistic Mental health & Stress Management Care.",
+      "description": "<p><strong style=\"color: hsl(var(--foreground));\">Dr. Sisir Kumar Mondal (MD Psychiatry)</strong><span style=\"color: hsl(var(--foreground));\"> provides comprehensive mental health care, specializing in </span><em style=\"color: hsl(var(--foreground));\">stress, anxiety, depression</em><span style=\"color: hsl(var(--foreground));\">, and emotional well-being. He adopts a holistic approach that combines medical treatment, counseling, and lifestyle management to ensure long-term recovery and mental balance. His empathetic and personalized approach has helped countless patients regain confidence and mental peace. For more details, please visit the website<b>&nbsp;&nbsp;</b></span><b style=\"color: hsl(var(--foreground));\">https://drsisir.com</b></p><p></p>",
+      "keywords": [
+        "Dr. Sisir Mondal",
+        "psychiatrist Kolkata",
+        "mental health expert",
+        "depression treatment"
+      ],
+      "buttonText": "Know More"
+    },
+    {
+      "id": "team3",
+      "name": "Dr. Anurupa Mondal",
+      "role": "MD Paediatrics",
+      "image": "/uploads/1756974202098-Anurupa_Pad_500x550.jpg",
+      "slug": "dr-anurupa-mondal",
+      "title": "Dr. Aparupa Mondal - Child Specialist & Paediatrician at SRM Arnik Clinic",
+      "short_description": "Compassionate paediatrician dedicated to child wellness from infancy to adolescence.",
+      "description": "<p><strong>Dr. Anurupa Mondal (MD Paediatrics)</strong> offers specialized medical care for <em>infants, children, and adolescents</em>. Her expertise includes preventive healthcare, vaccination programs, growth and development monitoring, and child nutrition counseling. With her kind and patient-centered approach, she ensures that each child receives attentive and comprehensive care in a comforting environment.&nbsp;<span style=\"font-size: 0.875rem; color: rgb(42, 39, 48);\">&nbsp;For more details, please visit the website</span><span style=\"font-size: 0.875rem; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246/0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-color: rgb(228, 228, 231); font-weight: bolder; color: rgb(42, 39, 48);\">&nbsp;</span></p><p>https://dranurupa.com</p>",
+      "keywords": [
+        "Dr. Aparupa Mondal",
+        "paediatrician Kolkata",
+        "child doctor",
+        "SRM Arnik Clinic"
+      ],
+      "buttonText": "Know More"
+    },
+    {
+      "id": "team4",
+      "name": "Dr. Tarak Choudhury",
+      "role": "DM Nephrology",
+      "image": "/uploads/1754466538404-Dr.Tarak_Choudhury_500x550.jpg",
+      "slug": "dr-tarak-choudhury",
+      "title": "Nephrology Specialist in Kolkata | Dr. Tarak Choudhury",
+      "short_description": "Renowned nephrologist specializing in advanced kidney and renal treatments.",
+      "description": "<p><strong>Dr. Tarak Choudhury (DM Nephrology)</strong> is an expert in <em>kidney and renal care</em>, offering advanced diagnosis and management for chronic kidney disease, dialysis care, and transplant follow-up. He focuses on patient education, preventive nephrology, and compassionate treatment to ensure the best possible outcomes for all his patients.&nbsp;<span style=\"font-size: 0.875rem; color: rgb(42, 39, 48);\">&nbsp;For more details, please visit the website</span><span style=\"font-size: 0.875rem; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246/0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-color: rgb(228, 228, 231); font-weight: bolder; color: rgb(42, 39, 48);\">&nbsp;</span></p><p><span style=\"font-size: 0.875rem; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246/0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-color: rgb(228, 228, 231); font-weight: bolder; color: rgb(42, 39, 48);\">https://drtarak.com</span></p>",
+      "keywords": [
+        "best nephrologist in New Town Kolkata",
+        "kidney doctor",
+        "renal specialist"
+      ],
+      "buttonText": "Know More"
+    }
+  ],
+  "createdAt": "2025-07-07T06:39:46.374Z",
+  "updatedAt": "2026-02-10T07:54:45.553Z"
+}

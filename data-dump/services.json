@@ -1,0 +1,469 @@
+{
+  "page": "home",
+  "section": "services",
+  "data": {
+    "isEnable": true,
+    "services": [
+      {
+        "id": "service1",
+        "title": "AI-Driven Efficiency: Transform Your Salon Operations | SalonFlow Pro",
+        "description": "<h3>AI Powered Work Flow</h3><p>Bring order to busy workdays with an AI-first workflow that helps your team move faster, make fewer mistakes, and focus on high-impact creative tasks. From smart task routing to proactive nudges, the system keeps everyone aligned and your salon processes running smoothly—without manual follow-ups or messy notebooks.</p><h4>What you get</h4><ul><li><strong>Smart automation:</strong> Trigger actions from completed services, approvals, or client check-ins so routine work completes itself.</li><li><strong>Context-aware suggestions:</strong> AI recommends next steps (like upsell opportunities or follow-up treatments) based on client history and preferences.</li><li><strong>Unified timelines:</strong> See every client visit, service, and product purchase in one clean view.</li><li><strong>Cross-tool orchestration:</strong> Connect POS, scheduling, client messaging, and inventory to eliminate double-entry.</li><li><strong>Built-in governance:</strong> Staff roles, audit trails, and versioning keep operations compliant and traceable.</li></ul><p>Whether you’re streamlining client check-ins, stylist schedules, or inventory reorders, this AI-powered engine adapts to your way of working and scales with you—so every workflow gets easier over time.</p>",
+        "image": "/uploads/1770469797156-AI-Driven_Efficiency.webp",
+        "slug": "ai-driven-efficiency-transform-your-salon-operations-salonflow",
+        "meta_title": "AI Powered Workflow for Salons - Smart Salon Management | SalonFlow Pro",
+        "meta_description": "Automate and optimize your salon operations with SalonFlow Pro's AI Powered Workflow. Boost efficiency, reduce administrative load, and enhance client care. Start your smart salon transformation today!",
+        "keywords": [
+          "AI Powered Workflow",
+          "Salon Management Software",
+          "AI for Salons",
+          "Salon Automation",
+          "Smart Salon Solutions",
+          "AI Salon Management System",
+          "SalonFlow Pro Features",
+          "Reduce Administrative Load",
+          "Automated Scheduling",
+          "Client Management AI"
+        ],
+        "alt_text": "ai-driven-effeciency-salon-operations",
+        "short_highlights": [
+          "Automate repetitive tasks end-to-end",
+          "AI suggestions for next best action",
+          "Timeline view for full visibility",
+          "Secure staff roles and approvals"
+        ],
+        "enabled": true,
+        "short_description": "Free your stylists from administrative work. SalonFlow Pro's AI-powered workflow automates scheduling, client intake, and inventory, boosting efficiency and improving focus on client experience.",
+        "primaryButton": {
+          "enabled": false,
+          "buttonText": "Schedule a Demo",
+          "chooseModuleToOpen": "demo"
+        },
+        "secondaryButton": {
+          "enabled": false,
+          "buttonText": "Know More",
+          "chooseModuleToOpen": "demo"
+        },
+        "tertiaryButton": {
+          "enabled": false,
+          "buttonText": "Contact Us",
+          "chooseModuleToOpen": "contact"
+        }
+      },
+      {
+        "id": "service2",
+        "title": "Seamless Salon Appointment Scheduling Software | SalonFlow Pro",
+        "description": "<h3><b>Effortless Digital Appointment Management</b></h3><p>Stop struggling with paper diaries and phone tag. <b>SalonFlow Pro's Appointment Management</b> module is the core of our system, designed to boost your salon's <b>efficiency</b> and transform the <b>client booking experience</b>. From a single stylist to a bustling multi-chair salon, we provide a robust and easy-to-use solution.</p><h4><b>Key Features Designed to Optimize Your Workflow:</b></h4><ul><li><p><b>Intuitive Drag-and-Drop Interface:</b> Easily schedule, reschedule, and manage appointments across multiple stylists, stations, and services from one central, color-coded dashboard.</p></li><li><p><b>Integrated Online Client Booking:</b> Give your clients the convenience of booking, rescheduling, or canceling appointments 24/7 directly through your website, Instagram, or a dedicated client portal, reducing the burden on your reception staff.</p></li><li><p><b>Smart Automated Reminders:</b> Drastically <b>reduce no-shows</b> with automatic SMS, WhatsApp, and email reminders sent at customizable intervals. Keep your salon chairs full and revenue reliable.</p></li><li><p><b>Multi-Location & Resource Management:</b> Efficiently manage schedules for all your salon branches and allocate resources like wash stations or specific treatment rooms seamlessly.</p></li><li><p><b>Service Customization:</b> Allow clients to book specific stylists and add on treatments (like a deep conditioning treatment with a haircut) directly in the booking flow.</p></li></ul><h4><b>The SalonFlow Pro Advantage:</b></h4><p>Our <b>Salon Appointment Scheduling Software</b> saves time for your <b>reception staff</b>, increases stylist utilization, and provides clients with a modern, hassle-free booking experience. Spend less time on the phone and more time creating beautiful hair.</p><p><b>Ready to revolutionize your client flow? Schedule a demo of SalonFlow Pro today!</b></p>",
+        "image": "/uploads/1770481536984-Seamless_Clinic_Appointment_Scheduling_Software.webp",
+        "slug": "seamless-salon-appointment-scheduling-software-salonflow",
+        "meta_title": "SalonFlow Pro Appointment Management: Simplify Scheduling & Reduce No-Shows",
+        "meta_description": "SalonFlow Pro offers advanced Appointment Management software for salons. Streamline stylist scheduling, automate reminders, enable online booking, and significantly reduce client no-shows.",
+        "keywords": [
+          "appointment management software",
+          "salon scheduling software",
+          "stylist booking system",
+          "client scheduling software",
+          "online appointment booking",
+          "appointment reminder system",
+          "salon appointment app",
+          "best appointment management software for salons",
+          "stylist scheduling system with online booking"
+        ],
+        "alt_text": "salon-appointment-scheduling-software-salonflow-pro",
+        "short_highlights": [
+          "One-click booking from any channel",
+          "AI-optimized time slots",
+          "Auto reminders & confirmations",
+          "Easy reschedule without phone calls"
+        ],
+        "enabled": true,
+        "short_description": "Optimize your client flow with SalonFlow Pro's intelligent scheduling. Enable online booking, send automated reminders, and dramatically reduce no-shows.",
+        "primaryButton": {
+          "enabled": false,
+          "buttonText": "Schedule a Demo",
+          "chooseModuleToOpen": "appointment"
+        },
+        "secondaryButton": {
+          "enabled": false,
+          "buttonText": "Know More",
+          "chooseModuleToOpen": "demo"
+        },
+        "tertiaryButton": {
+          "enabled": false,
+          "buttonText": "Contact Us",
+          "chooseModuleToOpen": "contact"
+        }
+      },
+      {
+        "id": "service3",
+        "title": "Salon Inventory & Supply Chain Management Software | SalonFlow Pro",
+        "description": "<h3>Optimize Your Salon's Operations with Smart Inventory Management</h3><p>In a busy salon, efficient management of <b>hair color, retail products</b>, and <b>back-bar supplies</b> is critical for profitability. The Inventory & <b>Supply Chain Management</b> module within SalonFlow Pro is engineered to transform a complex, manual process into a seamless, automated workflow.</p><h4>Key Features & Benefits:</h4><ul><li><p><b>Real-Time Stock Tracking:</b> Gain immediate, accurate visibility into every product. Track <b>hair color tubes, retail shampoos, and styling tools</b> across multiple storage locations in <b>real-time</b>.</p></li><li><p><b>Automated Reorder Alerts:</b> Eliminate running out of a client's specific color formula and prevent product expiration. Set <b>minimum stock levels</b> and receive automatic notifications when items need reordering.</p></li><li><p><b>Supplier & Purchase Order Management:</b> Centralize all vendor information and <b>purchase orders (POs)</b>. Track lead times, manage payments, and ensure you always have your best-selling products in stock.</p></li><li><p><b>Wastage & Expiry Control:</b> Utilize <b>First-In, First-Out (FIFO)</b> logic to automatically manage stock rotation, minimizing financial loss from expired color or products.</p></li><li><p><b>Integrated Retail Point of Sale:</b> Seamlessly connect inventory data with client sales. Automatically deduct products from stock upon sale, simplifying audits and reducing manual entry.</p></li><li><p><b>Reporting & Analytics:</b> Generate detailed <b>inventory reports</b> on consumption rates, cost of goods sold (COGS), and best-selling retail items to inform better purchasing decisions.</p></li></ul><p>With SalonFlow Pro, your staff spends less time counting products and more time focusing on clients. Experience a robust system designed for the specific <b>supply chain needs of modern salons</b>.</p>",
+        "image": "/uploads/1770469971454-Clinic_Inventory_&_Supply_Chain_Management.webp",
+        "slug": "salon-inventory-supply-chain-management-software-salonflow",
+        "meta_title": "Salon Inventory Management Software | Supply Chain | SalonFlow Pro",
+        "meta_description": "Optimize salon supply chain with SalonFlow Pro inventory management software. Track hair color, retail products, minimize waste, and automate reordering for efficiency.",
+        "keywords": [
+          "Salon inventory management software",
+          "Hair salon inventory software",
+          "Salon supply chain management",
+          "Product tracking for salons",
+          "Hair color inventory",
+          "Retail POS for salon",
+          "Salon inventory control",
+          "Salon inventory reorder automation",
+          "Best inventory management system for salons",
+          "SalonFlow Pro inventory features"
+        ],
+        "alt_text": "salon-inventory-supply-chain-management-salonflow-pro",
+        "short_highlights": [
+          "Accurate demand forecasting",
+          "Auto-generated purchase orders",
+          "Supplier performance insights",
+          "Multi-location visibility"
+        ],
+        "enabled": true,
+        "short_description": "Eliminate stockouts and product wastage. SalonFlow Pro offers smart inventory management software for salons, streamlining color, retail, and operational efficiency.",
+        "primaryButton": {
+          "enabled": false,
+          "buttonText": "Schedule a Demo",
+          "chooseModuleToOpen": "demo"
+        },
+        "secondaryButton": {
+          "enabled": false,
+          "buttonText": "Know More",
+          "chooseModuleToOpen": "services"
+        },
+        "tertiaryButton": {
+          "enabled": false,
+          "buttonText": "Contact Us",
+          "chooseModuleToOpen": "contact"
+        }
+      },
+      {
+        "id": "1752927133701",
+        "title": "SalonFlow Pro Billing & Sales: Effortless Salon Invoicing and Payments",
+        "description": "<h3>Maximize Revenue with Integrated Sales & Billing</h3><p>Efficient <b>sales and billing</b> is the backbone of successful <b>salon management</b>. SalonFlow Pro's powerful financial module is designed to eliminate manual errors, accelerate payment cycles, and provide clear financial oversight, freeing your staff to focus on the client in the chair.</p><p><b>Transform your salon administration</b> with a system built for accuracy and speed.</p><h3>Key Features of SalonFlow Pro Billing:</h3><ul><li><p><b>Automated Invoicing:</b> Quickly generate client invoices for services and retail products directly from the appointment record. Reduce data entry and ensure accurate charges every time.</p></li><li><p><b>Flexible Payment Tracking:</b> Easily accept and track various payment types, including cash, card, gift certificates, and <b>digital payments</b>. The system provides real-time updates on outstanding balances.</p></li><li><p><b>Product & Inventory Sales:</b> Manage the sales of retail products directly within the system. Maintain accurate inventory counts and track revenue streams comprehensively.</p></li><li><p><b>Staff Commission Tracking:</b> Automatically calculate stylist commissions based on services and retail sales, making payroll simple and transparent.</p></li><li><p><b>Financial Reporting:</b> Gain instant access to critical data. Run reports on daily sales, service vs. retail revenue, revenue per stylist, and overall financial health to inform better business decisions.</p></li></ul><p>SalonFlow Pro's integrated <b>Sales and Billing module</b> ensures accuracy, reduces administrative burden, and helps you achieve a seamless and professional client payment experience.</p>",
+        "image": "/uploads/1770469952120-Billing_&_Sales.webp",
+        "slug": "salonflow-billing-sales-effortless-salon-invoicing-and-payments",
+        "meta_title": "SalonFlow Pro Sales & Billing Software: Salon Invoicing, Client Payment & Revenue Management",
+        "meta_description": "Automate sales & billing with SalonFlow Pro. Generate professional invoices, process client payments, manage outstanding balances, track revenue, and calculate staff commissions effortlessly.",
+        "keywords": [
+          "Salon Billing Software",
+          "Salon Invoicing Software",
+          "Client Billing System",
+          "Salon Payment Processing",
+          "Salon Revenue Management",
+          "Accounts Receivable for Salon",
+          "Salon management software sales and billing",
+          "How to automate salon invoicing"
+        ],
+        "alt_text": "effortless-salon-invoicing-and-payment",
+        "short_highlights": [],
+        "enabled": true,
+        "short_description": "Streamline your salon's financial processes with SalonFlow Pro's integrated Sales and Billing module. Manage invoices, track payments, and calculate commissions with ease.",
+        "primaryButton": {
+          "enabled": false,
+          "buttonText": "Schedule a Demo",
+          "chooseModuleToOpen": "demo"
+        },
+        "secondaryButton": {
+          "enabled": false,
+          "buttonText": "Know More",
+          "chooseModuleToOpen": "demo"
+        },
+        "tertiaryButton": {
+          "enabled": false,
+          "buttonText": "Contact Us",
+          "chooseModuleToOpen": "contact"
+        }
+      },
+      {
+        "id": "1752927408648",
+        "title": "Secure Client and Stylist Profile Management | SalonFlow Pro",
+        "description": "<h3>Client & Stylist Records</h3><p>Keep every profile, service history, and interaction organized in one secure hub. SalonFlow Pro is adaptable for any salon team that manages people and their records. Advanced search, role-based access, and version history ensure the right people see the right info at the right time.</p><h4>Highlights</h4><ul><li><strong>Unified profiles:</strong> Store client contacts, service history, formulas (color notes), photos, and product preferences together.</li><li><strong>Fast search:</strong> Find clients by name, phone, or tags instantly.</li><li><strong>Permissions & privacy:</strong> Granular roles (Owner, Manager, Stylist, Receptionist), audit trails, and data controls.</li><li><strong>Templates:</strong> Standardize client intake forms, consultation checklists, and service summaries.</li><li><strong>Integrations:</strong> Connect calendars, messaging, and e-sign for smooth workflows.</li></ul><p>A clean, secure record system that scales as your salon grows—without paper notes or scattered tools.</p>",
+        "image": "/uploads/1770469933739-Secure_Patient_and_Doctor_Records.webp",
+        "slug": "secure-client-and-stylist-profile-management-salonflow",
+        "meta_title": "SalonFlow Pro Client & Stylist Records Management Software",
+        "meta_description": "Securely keep Client & Stylist records in SalonFlow Pro. Digitize service history, color formulas, appointments, and staff management with our top-rated salon application.",
+        "keywords": [
+          "Client Records Management Software",
+          "Stylist Profile App",
+          "Salon Management Software",
+          "Client Management System for Salons",
+          "Salon Management Application",
+          "SalonFlow Pro Features",
+          "Best software for stylist and client records",
+          "Salon client management system"
+        ],
+        "alt_text": "secure-client-stylist-record-management",
+        "short_highlights": [
+          "Unified contact & service hub",
+          "Granular staff roles & privacy",
+          "Lightning-fast client search",
+          "Templates for consultation consistency"
+        ],
+        "enabled": true,
+        "short_description": "Streamline your salon with secure, digital Client & Stylist Profiles. Effortlessly manage service history, color formulas, appointments, and staff credentials with SalonFlow Pro.",
+        "primaryButton": {
+          "enabled": false,
+          "buttonText": "Book a Demo",
+          "chooseModuleToOpen": "appointment"
+        },
+        "secondaryButton": {
+          "enabled": false,
+          "buttonText": "Know More",
+          "chooseModuleToOpen": "services"
+        },
+        "tertiaryButton": {
+          "enabled": false,
+          "buttonText": "Contact Us",
+          "chooseModuleToOpen": "contact"
+        }
+      },
+      {
+        "id": "1757592895777",
+        "title": "SalonFlow Pro Financial Setup: Seamless Billing & Payment Integration",
+        "description": "<h3>Financial Set-Up</h3><p>Stand up a clean financial backbone for your salon without the heavy lifting. Map your chart of accounts, taxes, payment methods, and staff commissions once—then let automation keep everything consistent. Perfect for new implementations or migrating from spreadsheets.</p><h4>What’s included</h4><ul><li><strong>Guided configuration:</strong> Income accounts (services, retail), expense categories, and tax settings set up the right way.</li><li><strong>Bank & gateway links:</strong> Connect payment rails for smooth reconciliation.</li><li><strong>Commission templates:</strong> Set up different commission structures for stylists (percentage of service, retail commission, booth rent).</li><li><strong>Starter reports:</strong> P&L, cash flow, and sales by stylist out of the box.</li><li><strong>Scalable foundations:</strong> Built to grow with multi-location, multi-currency needs.</li></ul><p>Launch faster with best-practice guardrails and automation that keeps your books tidy from day one.</p>",
+        "image": "/uploads/1770469912803-Financial_Setup.webp",
+        "slug": "salonflow-financial-setup-seamless-billing-payment-integration",
+        "meta_title": "SalonFlow Pro Financial Setup: Billing, Taxes & Reporting",
+        "meta_description": "Expert Financial Set-Up for SalonFlow Pro App. Get your billing, accounts, taxes, staff commissions, and financial reporting configured perfectly from day one for maximum salon efficiency.",
+        "keywords": [
+          "SalonFlow Pro financial setup",
+          "SalonFlow Pro billing configuration",
+          "SalonFlow Pro accounts setup",
+          "SalonFlow Pro financial reporting",
+          "SalonFlow Pro tax setup",
+          "Salon management financial services",
+          "Salon billing software setup",
+          "SalonFlow Pro implementation",
+          "Salon management financial services"
+        ],
+        "alt_text": "financial-set-up-billing-payment-integration-salon",
+        "short_highlights": [
+          "Guided account & tax mapping",
+          "Connected banks & gateways",
+          "Out-of-the-box reports",
+          "Commission structure templates"
+        ],
+        "enabled": true,
+        "short_description": "Quickly set up your salon's financial system with SalonFlow Pro. Optimize revenue, integrate payment gateways, manage staff commissions, and start taking payments on day one with our easy-to-use tools.",
+        "primaryButton": {
+          "enabled": false,
+          "buttonText": "Schedule a Demo",
+          "chooseModuleToOpen": "demo"
+        },
+        "secondaryButton": {
+          "enabled": false,
+          "buttonText": "Know More",
+          "chooseModuleToOpen": "demo"
+        },
+        "tertiaryButton": {
+          "enabled": false,
+          "buttonText": "Contact Us",
+          "chooseModuleToOpen": "contact"
+        }
+      },
+      {
+        "id": "1757593043342",
+        "title": "Salon Performance Dashboard and Reporting - SalonFlow Pro",
+        "description": "<h3>Transform raw data into actionable insights with the <b>SalonFlow Pro Performance Dashboard & Reporting</b> module. Our comprehensive analytics tools are designed to give salon owners and managers a real-time, 360-degree view of their operations, driving better decision-making and improving <b>salon efficiency</b> and profitability.</h3><div><b>Key Features & Benefits:</b></div><div><b>Real-Time Performance Tracking:</b> Monitor crucial <b>Key Performance Indicators (KPIs)</b> such as client traffic, appointment no-show rates, stylist utilization, and average ticket value.</div><div><b>Financial & Revenue Reporting:</b> Get detailed reports on salon <b>revenue</b> (by service vs. retail), outstanding balances, and service profitability by stylist to optimize your financial health.</div><div><b>Customizable Dashboards:</b> Tailor your visual <b>dashboard</b> to focus only on the metrics that matter most to your business. Export reports instantly for easy sharing and review.</div><div><b>Operational Analytics:</b> Identify your busiest times, most popular services, and top-selling retail products to boost operational <b>efficiency</b> and client satisfaction. <b>SalonFlow Pro</b> turns data into your competitive advantage.</div>",
+        "image": "/uploads/1770469892672-Clinic_Performance_Dashboard_and_Reporting.webp",
+        "slug": "salon-performance-dashboard-and-reporting-salonflow",
+        "meta_title": "Salon Performance Dashboard & Reporting | SalonFlow Pro",
+        "meta_description": "Analyze your salon's health with SalonFlow Pro's powerful dashboard. Get instant insights, track KPIs, and generate essential reports for better management and growth.",
+        "keywords": [
+          "salon performance dashboard",
+          "salon management reports",
+          "salon KPI tracking",
+          "salon data visualization"
+        ],
+        "alt_text": "salon-performance-dashboard-and-reporting",
+        "short_highlights": [
+          "Real-time KPIs in one view",
+          "Ask in plain English",
+          "Role-based dashboards",
+          "Auto-shared weekly reports"
+        ],
+        "enabled": true,
+        "short_description": "Unlock key insights with SalonFlow Pro's integrated performance dashboard. Track KPIs, revenue by service/retail, and client flow for better salon management.",
+        "primaryButton": {
+          "enabled": false,
+          "buttonText": "Schedule a Demo",
+          "chooseModuleToOpen": "demo"
+        },
+        "secondaryButton": {
+          "enabled": false,
+          "buttonText": "Know More",
+          "chooseModuleToOpen": "demo"
+        },
+        "tertiaryButton": {
+          "enabled": false,
+          "buttonText": "Contact Us",
+          "chooseModuleToOpen": "contact"
+        }
+      },
+      {
+        "id": "1757593140863",
+        "title": "Integrated Website Content Management for Salons and Stylists | SalonFlow Pro",
+        "description": "<h3><p>Take control of your digital presence with <b>SalonFlow Pro's Integrated Website Content Management</b> service. Stop juggling multiple systems and start managing your salon's entire online footprint—from your public website to client-specific portals—all within your core SalonFlow Pro system.</p></h3><h4><b>Key Features & Benefits for Salon Owners:</b></h4><ul><li><p><b>Single Source of Truth:</b> Update salon hours, services, stylist bios, and contact information once. The information automatically populates across your website and the client management system, ensuring <b>data consistency</b> and accuracy.</p></li><li><p><b>Built-in SEO Tools:</b> Tools to help optimize your content, headings, and meta-descriptions, making it easier for potential <b>clients to find your salon</b> online when searching for hair and beauty services.</p></li><li><p><b>Effortless Content Updates:</b> Use an intuitive, <b>drag-and-drop editor</b> to add blogs on hair trends, news updates, or promotional banners for new services without needing external web developers.</p></li><li><p><b>Seamless Client Portal Integration:</b> The content management system is deeply connected to the client portal, allowing for a smooth transition for clients looking to <b>book appointments online</b> or view their service history.</p></li><li><p><b>Showcase Your Work:</b> Easily create and manage a portfolio gallery to showcase your stylists' best work, attracting new clients and inspiring existing ones.</p></li></ul><p><b>Simplify your operations, improve your visibility, and provide a better digital experience for your clients with SalonFlow Pro integrated website content management.</b></p>",
+        "image": "/uploads/1770469875293-Integrated_Website_Content_Management_for_Clinics_and_Doctor.webp",
+        "slug": "integrated-website-content-management-for-salons-and-stylists-salonflow",
+        "meta_title": "Integrated Website CMS | SalonFlow Pro Salon Management Software",
+        "meta_description": "Manage your salon's website content, stylist portfolios, and blog directly within SalonFlow Pro. Streamline operations, improve SEO, and maintain a professional online presence with our integrated CMS.",
+        "keywords": [
+          "integrated website content management",
+          "salon website CMS",
+          "SalonFlow Pro content management",
+          "beauty salon website builder",
+          "centralized salon content",
+          "CMS integration for salons",
+          "salon management software website",
+          "client portal content management",
+          "SalonFlow Pro SEO"
+        ],
+        "alt_text": "integrated-website-content-management-salon",
+        "short_highlights": [
+          "AI help for drafts & headlines",
+          "Built-in SEO guidance",
+          "Reusable content blocks",
+          "Multi-site publishing for chains"
+        ],
+        "enabled": true,
+        "short_description": "Manage your salon & stylist's website content, portfolios, and services directly within SalonFlow Pro. Seamlessly update information and maintain your online presence from a single, integrated platform.",
+        "primaryButton": {
+          "enabled": false,
+          "buttonText": "Schedule a Demo",
+          "chooseModuleToOpen": "demo"
+        },
+        "secondaryButton": {
+          "enabled": false,
+          "buttonText": "Know More",
+          "chooseModuleToOpen": "demo"
+        },
+        "tertiaryButton": {
+          "enabled": false,
+          "buttonText": "Contact Us",
+          "chooseModuleToOpen": "contact"
+        }
+      },
+      {
+        "id": "1757593252285",
+        "title": "Multi-Site Branding: Unify Your Salon's Branding with SalonFlow Pro",
+        "description": "<h3><b>Multi-Site Branding: Consistency & Control for Multi-Location Salons</b></h3><p>Managing branding across multiple salon locations can be a logistical nightmare, leading to inconsistent client experiences and diluted brand identity. <b>SalonFlow Pro's Multi-Site Branding service</b> solves this challenge by giving you the power to maintain a <b>unified, professional brand</b> across all your branches, while still allowing for necessary local customization.</p><h4><b>Key Features & Benefits:</b></h4><ul><li><p><b>Centralized Brand Management:</b> Control core elements like logos, color schemes, and system-wide messaging from a single, intuitive dashboard. Apply changes instantly across every registered salon location.</p></li><li><p><b>Location-Specific Customization:</b> While the core brand is unified, you retain the flexibility to customize local details, such as:</p><ul><li><p>Specific branch contact information and hours.</p></li><li><p>Localized appointment confirmation emails.</p></li><li><p>Per-location header/footer text on receipts and documents.</p></li></ul></li><li><p><b>Enhanced Client Trust & Recognition:</b> A consistent client portal, digital receipt, and appointment reminder experience builds immediate trust and reinforces your professional image, regardless of which branch a client visits.</p></li><li><p><b>Role-Based Access & Security:</b> Define which administrators can control system-wide branding versus those who can only make location-specific updates, ensuring your brand guidelines are strictly followed.</p></li><li><p><b>Seamless Onboarding for New Sites:</b> Quickly integrate new salon acquisitions or openings by applying your established brand profile with just a few clicks, minimizing setup time and ensuring immediate compliance.</p></li></ul><p><b>Ready to unify your multi-location salon operations and deliver a flawlessly branded client experience?</b> Discover how SalonFlow Pro brings consistency and control to your entire beauty network.</p>",
+        "image": "/uploads/1770481423895-Multi-Site_Branding.webp",
+        "slug": "multi-site-branding-unify-your-salons-branding-with-salonflow",
+        "meta_title": "Multi-Site Branding | SalonFlow Pro Management App",
+        "meta_description": "Unify your brand across multiple salon locations with SalonFlow Pro's Multi-Site Branding feature. Custom logos, colors, and templates for consistent client experience.",
+        "keywords": [
+          "Salon Management Multi-Site Branding",
+          "Multi-Salon Branding Software",
+          "SalonFlow Pro Multi-Site Customization",
+          "Salon Chain Branding Solutions",
+          "Salon Software White Label",
+          "Multi-Location Salon Branding",
+          "Salon Software Brand Consistency",
+          "Custom Salon Templates",
+          "Salon Chain Management"
+        ],
+        "alt_text": "unify-your-salon-with-salonflow-pro",
+        "short_highlights": [
+          "Central brand kits & themes",
+          "Bulk updates across sites",
+          "AI tone & compliance checks",
+          "Local edits with approvals"
+        ],
+        "enabled": false,
+        "short_description": "Ensure every branch of your salon reflects a consistent, professional brand. SalonFlow Pro's Multi-Site Branding lets you centralize control while customizing per-location experience.",
+        "primaryButton": {
+          "enabled": false,
+          "buttonText": "Schedule a Demo",
+          "chooseModuleToOpen": "demo"
+        },
+        "secondaryButton": {
+          "enabled": false,
+          "buttonText": "Know More",
+          "chooseModuleToOpen": "demo"
+        },
+        "tertiaryButton": {
+          "enabled": false,
+          "buttonText": "Contact Us",
+          "chooseModuleToOpen": "contact"
+        }
+      },
+      {
+        "id": "1757598911305",
+        "title": "Salon Expense And Cost Management Software | SalonFlow Pro",
+        "description": "<h3>Expense & Cost Management</h3><p>See where your money goes and keep budgets on track with painless expense capture and AI insights. Submit receipts for color orders, salon supplies, or rent from anywhere, auto-categorize spend, and approve in a tap. Real-time cost analytics highlight trends and savings opportunities—no more month-end surprises.</p><h4>Built for control</h4><ul><li><strong>Smart capture:</strong> OCR and email parsing log expenses automatically.</li><li><strong>Policy automation:</strong> Category rules, limits, and workflows reduce manual checks.</li><li><strong>Department budgets:</strong> Track planned vs. actual for services vs. retail with alerts on variances.</li><li><strong>Vendor insights:</strong> Spot duplicate charges from beauty suppliers and negotiate better rates.</li><li><strong>Seamless exports:</strong> Sync to your accounting tools in one click.</li></ul><p>From color inventory to utility bills, you’ll manage spend with clarity—and find savings fast.</p>",
+        "image": "/uploads/1770469850468-Clinic_Expense_And_Cost_Management_Software.webp",
+        "slug": "salon-expense-and-cost-management-software-salonflow",
+        "meta_title": "SalonFlow Pro: Salon Expense & Cost Management Software",
+        "meta_description": "Efficiently track all salon expenses, product costs, and overhead with SalonFlow Pro. Gain financial clarity, reduce losses, and boost salon profitability today.",
+        "keywords": [
+          "salon expense management software",
+          "beauty salon cost tracking",
+          "salon management software with accounting",
+          "product inventory cost management",
+          "salon overhead cost reduction",
+          "SalonFlow Pro expense tracker",
+          "how to manage salon expenses and profit",
+          "best software for tracking salon supply costs"
+        ],
+        "alt_text": "",
+        "short_highlights": [
+          "Auto-captured receipts & emails",
+          "Policy rules & quick approvals",
+          "Live budget vs. actuals",
+          "Vendor spend insights"
+        ],
+        "enabled": true,
+        "short_description": "Automate expense capture and get live spend insights so you can control salon costs with confidence.",
+        "primaryButton": {
+          "enabled": false,
+          "buttonText": "Book a Demo",
+          "chooseModuleToOpen": "appointment"
+        },
+        "secondaryButton": {
+          "enabled": false,
+          "buttonText": "Know More",
+          "chooseModuleToOpen": "services"
+        },
+        "tertiaryButton": {
+          "enabled": false,
+          "buttonText": "Contact Us",
+          "chooseModuleToOpen": "contact"
+        }
+      },
+      {
+        "id": "1769586521324",
+        "enabled": true,
+        "title": "Online consultation booking through Stylist & Salon’s website",
+        "short_description": "Easily book hair and beauty appointments through your stylist or salon’s website. Enjoy real-time scheduling, instant confirmation, and 24/7 access to professional salon services.",
+        "description": "<div><p>Enjoy real-time scheduling and instant confirmation. Get the details and send pre-service consultation forms through the system. Confirmation and reminders over WhatsApp. Create your own digital style recommendations and aftercare notes, auto-fill client details from the appointment, save them after the service, and share via WhatsApp or email to the client.</p></div>",
+        "image": "/uploads/1769589684709-Gemini_Generated_Image_bstq6sbstq6sbstq.jpg",
+        "slug": "online-consultation-booking-through-stylist-salons-website",
+        "meta_title": "",
+        "meta_description": "",
+        "keywords": [],
+        "alt_text": "Online salon consultation booking",
+        "short_highlights": [],
+        "primaryButton": {
+          "enabled": false,
+          "buttonText": "Book Appointment",
+          "chooseModuleToOpen": "appointment"
+        },
+        "secondaryButton": {
+          "enabled": false,
+          "buttonText": "Know More",
+          "chooseModuleToOpen": "services"
+        },
+        "tertiaryButton": {
+          "enabled": false,
+          "buttonText": "Contact Us",
+          "chooseModuleToOpen": "contact"
+        }
+      }
+    ]
+  },
+  "createdAt": "2025-07-07T06:39:46.374Z",
+  "updatedAt": "2026-02-10T06:25:43.355Z"
+}

@@ -1,0 +1,35 @@
+{
+  "page": "home",
+  "section": "homepage_about",
+  "data": {
+    "image1": "/uploads/1762688349516-Procedure_1_500x600.png",
+    "image2": "/uploads/1754319138648-Home_Page_250x250.jpg",
+    "experience_years": "Experienced Doctors",
+    "subtitle": "Our Doctors/Clinic",
+    "title": "SRM ARNIK SKIN & HEALTHCARE CLINIC",
+    "description": "SRM ARNIK SKINss & HEALTHCARE CLINIC aims to be a one-stop destination for health and aesthetic needs, combining specialized dermatology with the convenience of multi-specialty medical care.",
+    "alt_text_image1": "SRM Arnik Skin & Healthcare Clinic New Town Kolkata",
+    "alt_text_image2": "Expert doctors at SRM Arnik Skin & Healthcare Clinic",
+    "meta_title": "SRM Arnik Clinic: Best Dermatologist in New Town Kolkata",
+    "meta_description": "Meet the expert dermatologists at SRM Arnik Skin & Healthcare Clinic in New Town, Kolkata. We offer advanced, trusted treatments for all skin, hair, and cosmetic concerns. Learn about our commitment to your health.",
+    "keywords": [
+      "dermatologist new town kolkata",
+      "skin clinic new town",
+      "srm arnik clinic",
+      "best skin specialist kolkata",
+      "hair fall treatment new town",
+      "cosmetic doctor new town",
+      "expert dermatologist srm arnik",
+      "advanced skin care treatments kolkata",
+      "trusted healthcare clinic new town"
+    ],
+    "slug": "SRM-Arnik-Clinic-Best-Dermatologist-in-New-Town-Kolkata",
+    "features": [
+      "Experienced Doctors",
+      "Multi-Specialty Care",
+      "Outstanding Results"
+    ],
+    "isEnable": false
+  },
+  "updatedAt": "2026-02-10T07:50:39.038Z"
+}

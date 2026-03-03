@@ -1,0 +1,132 @@
+{
+  "page": "home",
+  "section": "newAbout",
+  "data": {
+    "isEnable": true,
+    "hero": {
+      "heading": {
+        "html": "<h1>Empowering Digital Innovation</h1>"
+      },
+      "subheading": {
+        "html": "<p>We build scalable and secure web solutions for modern businesses.</p>"
+      },
+      "cta": {
+        "primary": {
+          "enabled": true,
+          "text": "Get Started",
+          "showIcon": true,
+          "chooseModuleToOpen": "contactForm"
+        },
+        "secondary": {
+          "enabled": true,
+          "text": "Learn More",
+          "showIcon": false,
+          "chooseModuleToOpen": "servicesSection"
+        },
+        "tertiary": {
+          "enabled": false,
+          "text": "Watch Demo",
+          "showIcon": true,
+          "chooseModuleToOpen": "videoModal"
+        }
+      }
+    },
+    "about": {
+      "heading": {
+        "html": "<h2>About Our Company</h2>"
+      },
+      "description": "We specialize in full-stack development using modern technologies like React, Next.js, and Django.",
+      "image": "/images/about/company.jpg"
+    },
+    "whatWeDo": {
+      "heading": {
+        "html": "<h2>What We Do</h2>"
+      },
+      "subheading": {
+        "html": "<p>Our core services designed for growth.</p>"
+      },
+      "services": [
+        {
+          "title": "Web Development",
+          "description": "Custom web applications with high performance and scalability.",
+          "icon": "code"
+        },
+        {
+          "title": "API Development",
+          "description": "Robust REST APIs for seamless frontend-backend integration.",
+          "icon": "server"
+        },
+        {
+          "title": "UI/UX Design",
+          "description": "Modern, responsive, and accessible design systems.",
+          "icon": "layout"
+        }
+      ]
+    },
+    "teams": {
+      "heading": {
+        "html": "<h2>Our Leadership Team</h2>"
+      },
+      "list": [
+        {
+          "image": "/images/team/ceo.jpg",
+          "title": "Chief Executive Officer",
+          "description": "Leads strategic vision and long-term company growth."
+        },
+        {
+          "image": "/images/team/cto.jpg",
+          "title": "Chief Technology Officer",
+          "description": "Oversees architecture, engineering standards, and innovation."
+        }
+      ]
+    },
+    "missionVision": {
+      "mission": {
+        "title": "Our Mission",
+        "description": "To deliver secure, scalable, and high-performance digital solutions that create measurable business impact."
+      },
+      "vision": {
+        "title": "Our Vision",
+        "description": "To become a globally recognized technology partner known for innovation and engineering excellence."
+      }
+    },
+    "coreValues": {
+      "heading": {
+        "html": "<h2>Our Core Values</h2>"
+      },
+      "list": [
+        {
+          "icon": "shieldfgh",
+          "title": "Integrity",
+          "description": "We maintain transparency and ethical standards in every engagement.",
+          "image": "/images/values/integrity.jpg"
+        },
+        {
+          "icon": "rocket",
+          "title": "Innovation",
+          "description": "We continuously adopt modern technologies to stay ahead.",
+          "image": "/images/values/innovation.jpg"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "Ready to Build Something Exceptional? Test",
+      "subheading": "Partner with us to transform your ideas into scalable digital products.",
+      "buttons": {
+        "primary": {
+          "text": "Contact Us",
+          "module": "contactForm"
+        },
+        "secondary": {
+          "text": "View Portfolio",
+          "module": "portfolioSection"
+        }
+      }
+    },
+    "stats": {
+      "clients": "350+",
+      "clientsText": "Satisfied Clients Worldwide and Universe"
+    }
+  },
+  "updatedAt": "2026-02-16T06:53:59.957Z"
+}

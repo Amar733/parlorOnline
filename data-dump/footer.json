@@ -1,0 +1,97 @@
+{
+  "page": "home",
+  "section": "footer",
+  "data": {
+    "logoUrl": "/uploads/1761184935849-250x250.png",
+    "title": "SRM ARNIK",
+    "description": "Your trusted Partner for comprehensive skincare and healthcare services...",
+    "socialLinks": {
+      "facebook": "https://facebook.com/yourpage",
+      "twitter": "https://twitter.com/yourpage",
+      "instagram": "https://instagram.com/yourpage",
+      "linkedin": "https://linkedin.com/yourpage"
+    },
+    "quickLinks": [
+      {
+        "id": "ql1",
+        "label": "About Us",
+        "url": "/about"
+      },
+      {
+        "id": "ql2",
+        "label": "Contact Us",
+        "url": "/contact"
+      },
+      {
+        "id": "ql3",
+        "label": "Privacy Policy",
+        "url": "/privacy-policy"
+      },
+      {
+        "id": "ql4",
+        "label": "Terms & Conditions",
+        "url": "/terms-and-conditions"
+      },
+      {
+        "id": "ql5",
+        "label": "Our Blog & News",
+        "url": "/blog"
+      },
+      {
+        "id": "ql6",
+        "label": "Our Team",
+        "url": "/team"
+      }
+    ],
+    "services": [
+      {
+        "id": "s1",
+        "name": "Dermatology",
+        "url": "/services/dermatology"
+      },
+      {
+        "id": "s2",
+        "name": "Cosmetic Treatments",
+        "url": "/services/cosmetic"
+      },
+      {
+        "id": "s3",
+        "name": "Hair Care",
+        "url": "/services/hair-care"
+      },
+      {
+        "id": "s4",
+        "name": "Aesthetic Services",
+        "url": "/services/aesthetic"
+      },
+      {
+        "id": "s5",
+        "name": "General Medicine",
+        "url": "/services/general"
+      },
+      {
+        "id": "s6",
+        "name": "Wellness Services",
+        "url": "/services/wellness"
+      }
+    ],
+    "contactInfo": {
+      "address": "CE A/1/151 1st Floor Near Axis Mall \nNew Town Kolkata -700156",
+      "email": "srmarnik@gmail.com",
+      "phone1": "+91 8981443595",
+      "phone2": "+91 8981447337"
+    },
+    "copyright": "SRM ARNIK SKIN & HEALTHCARE CLINIC (All rights reserved)",
+    "designer": {
+      "name": "T2P Office",
+      "url": "#"
+    },
+    "seo": {
+      "title": "SRM Arnik Clinic Contact | Skin & Hair Care | New Town Kolkata",
+      "description": "Get SRM Arnik Skin & Healthcare Clinic's contact details, address in New Town, Kolkata, quick links to services, and appointment booking information in our footer.",
+      "keywords": [],
+      "slug": "srm-arnik-clinic-contact-skin-hair-newtown-kolkata"
+    }
+  },
+  "updatedAt": "2026-02-10T07:44:32.601Z"
+}

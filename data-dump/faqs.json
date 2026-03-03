@@ -1,0 +1,58 @@
+{
+  "page": "home",
+  "section": "faqs",
+  "data": [
+    {
+      "id": "1",
+      "question": "What are your salon hours?",
+      "answer": "Our salon is open Monday to Sunday from 9:00 AM to 9:00 PM. We are closed on Tuesday and public holidays."
+    },
+    {
+      "id": "2",
+      "question": "How do I book an appointment?",
+      "answer": "You can book an appointment through our online booking system on this website, call our reception at the salon, or visit us in person. We recommend booking in advance to secure your preferred time slot with your favorite stylist."
+    },
+    {
+      "id": "3",
+      "question": "Do you accept walk-ins?",
+      "answer": "Yes, we welcome walk-ins, but appointments are highly recommended to avoid wait times and ensure availability of your preferred stylist."
+    },
+    {
+      "id": "4",
+      "question": "What should I bring to my first appointment?",
+      "answer": "Please bring a photo reference or inspiration for your desired look. If you have any allergies to hair or beauty products, please inform your stylist before the service begins. Please try to arrive 5-10 minutes early to complete any necessary consultation forms."
+    },
+    {
+      "id": "5",
+      "question": "What beauty services do you offer?",
+      "answer": "We offer a wide range of beauty services including haircuts, styling, coloring, highlights, keratin treatments, bridal makeup, facials, waxing, threading, manicures, pedicures, and advanced skin treatments."
+    },
+    {
+      "id": "6",
+      "question": "Do you offer home services?",
+      "answer": "Yes, we offer select home services for bridal makeup and special events. Please contact our reception directly to inquire about availability and pricing for at-home appointments."
+    },
+    {
+      "id": "1757604142220",
+      "question": "What are your service charges?",
+      "answer": "Our service charges vary depending on the stylist and the complexity of the service. For example: Haircuts start at ₹400, Facials range from ₹800 to ₹2500, and Bridal Makeup packages start at ₹5000. A one-time registration fee of ₹100 is applicable for all new clients."
+    },
+    {
+      "id": "1757604400743",
+      "question": "What is your cancellation policy?",
+      "answer": "We require at least 4 hours' notice for cancellations. Late cancellations or no-shows may incur a 50% charge of the booked service. Appointments can be rescheduled free of charge up to 24 hours in advance."
+    },
+    {
+      "id": "1758269990514",
+      "question": "Do you have bridal makeup services?",
+      "answer": "Yes, we specialize in bridal makeup and hairstyling. We offer trial sessions prior to the wedding day to ensure you achieve your perfect look. Packages include the bride, bridesmaids, and family members."
+    },
+    {
+      "id": "1758270121228",
+      "question": "Do you use premium hair and skin products?",
+      "answer": "Yes, we use only premium, professional-grade products from leading brands. Our stylists can also recommend the best home care products to maintain your look between salon visits."
+    }
+  ],
+  "createdAt": "2025-11-03T17:01:32.805Z",
+  "updatedAt": "2025-11-03T17:01:32.805Z"
+}

@@ -1,0 +1,119 @@
+{
+  "page": "home",
+  "section": "settings",
+  "data": {
+    "enabled": true,
+    "version": "v2",
+    "colorPalette": "blue",
+    "availableVersions": [
+      {
+        "name": "v1",
+        "label": "Classic Style"
+      },
+      {
+        "name": "v2",
+        "label": "Modern Style"
+      },
+      {
+        "name": "v3",
+        "label": "Minimal Style"
+      },
+      {
+        "name": "v4",
+        "label": "Advanced Style"
+      }
+    ],
+    "availablePalettes": [
+      {
+        "name": "default",
+        "label": "Default",
+        "colors": [
+          "hsl(173 80% 25%)",
+          "hsl(174 65% 85%)"
+        ]
+      },
+      {
+        "name": "green",
+        "label": "Green",
+        "colors": [
+          "hsl(142 76% 36%)",
+          "hsl(142 50% 90%)"
+        ]
+      },
+      {
+        "name": "blue",
+        "label": "Blue",
+        "colors": [
+          "hsl(217 91% 60%)",
+          "hsl(216 100% 97%)"
+        ]
+      },
+      {
+        "name": "rose",
+        "label": "Rose",
+        "colors": [
+          "hsl(347 77% 58%)",
+          "hsl(347 30% 92%)"
+        ]
+      },
+      {
+        "name": "indigo",
+        "label": "Indigo",
+        "colors": [
+          "hsl(245 86% 59%)",
+          "hsl(245 50% 93%)"
+        ]
+      },
+      {
+        "name": "orange",
+        "label": "Orange",
+        "colors": [
+          "hsl(25 95% 53%)",
+          "hsl(25 50% 94%)"
+        ]
+      },
+      {
+        "name": "slate",
+        "label": "Slate",
+        "colors": [
+          "hsl(215 39% 51%)",
+          "hsl(215 20% 92%)"
+        ]
+      },
+      {
+        "name": "stone",
+        "label": "Stone",
+        "colors": [
+          "hsl(35 22% 50%)",
+          "hsl(35 15% 91%)"
+        ]
+      },
+      {
+        "name": "violet",
+        "label": "Violet",
+        "colors": [
+          "hsl(262 82% 62%)",
+          "hsl(262 50% 93%)"
+        ]
+      },
+      {
+        "name": "teal",
+        "label": "Teal",
+        "colors": [
+          "hsl(180 75% 40%)",
+          "hsl(180 40% 90%)"
+        ]
+      },
+      {
+        "name": "red",
+        "label": "Red",
+        "colors": [
+          "hsl(0 72% 51%)",
+          "hsl(0 80% 96%)"
+        ]
+      }
+    ]
+  },
+  "createdAt": "2025-09-22T13:04:10.450Z",
+  "updatedAt": "2026-02-10T07:43:12.068Z"
+}
